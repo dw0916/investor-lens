@@ -1,0 +1,13 @@
+name = "investor-lens"
+main = ".open-next/worker.js"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat", "global_fetch_strictly_public"]
+
+routes = [
+  { pattern = "investorlens.win", custom_domain = true },
+  { pattern = "www.investorlens.win", custom_domain = true }
+]
+
+[assets]
+directory = ".open-next/assets"
+binding = "ASSETS"
